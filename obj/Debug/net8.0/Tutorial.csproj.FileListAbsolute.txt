@@ -1,0 +1,14 @@
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.GeneratedMSBuildEditorConfig.editorconfig
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.AssemblyInfoInputs.cache
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.AssemblyInfo.cs
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.csproj.CoreCompileInputs.cache
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.dll
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\refint\Tutorial.dll
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.pdb
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\bin\Debug\net8.0\Tutorial.exe
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\bin\Debug\net8.0\Tutorial.deps.json
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\bin\Debug\net8.0\Tutorial.runtimeconfig.json
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\bin\Debug\net8.0\Tutorial.dll
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\bin\Debug\net8.0\Tutorial.pdb
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\Tutorial.genruntimeconfig.cache
+D:\Daniel_Programacion\.Net\RawCode\Tutorial\obj\Debug\net8.0\ref\Tutorial.dll
