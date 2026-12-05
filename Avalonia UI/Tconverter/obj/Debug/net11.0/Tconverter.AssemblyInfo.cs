@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tconverter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1da8dfdd37bd656d5159ba400a64a6c96c8433d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bcb76f0ef1833c6dcd4c732a3db0fcb9effaf45e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tconverter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tconverter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

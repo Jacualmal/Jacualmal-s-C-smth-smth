@@ -23,7 +23,7 @@ public partial class MainWindow : Window
         else
         {
             Fahrenheit.Text = "0";
-            Celsius.Text = " ";
+            Celsius.Text = "";
         }
     }
     
