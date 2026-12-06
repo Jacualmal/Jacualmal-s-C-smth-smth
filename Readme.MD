@@ -1,6 +1,7 @@
 # What Is This Repo?
 
-This is my **C# learning repository** — step by step. Here you'll find all the lessons and mini projects I make through my learning adventure.
+This is my **C-C# learning repository** — step by step. Here you'll find all the lessons and mini projects I make through my learning adventure.
+On the first commit I talked about *C#*, but now I will update also my **C networking journey**
 
 # Some Background
 
@@ -12,10 +13,10 @@ Don't get me wrong: I still want to build my **servers, operating systems, and g
 
 Because .NET is big enough to catch my eye. And... I was bored. Installed it. And... here we are.
 
-Also because it's a C relative — my big boy <3
+Also because it's a **C relative** — my big boy <3
 
 # What to Expect?
 
-Just quick exercises in C#, not the big fancy stuff. This repo is mainly to share my progress with a few friends.
+Just quick exercises in C#, and some stuff On C with libuv, not the big fancy stuff. This repo is mainly to share my progress with a few friends.
 
 When I finish learning I might delete it
